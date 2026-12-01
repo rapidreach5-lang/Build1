@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freedom & Car Goal Tracker v2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Your Freedom & Car Goals</h1>
+      <p class="subtitle">Add multiple goals, log deposits, and see exact target dates.</p>
+
+      <label>Goal Name (e.g., BMW M2 / Moving Abroad)</label>
+      <input type="text" id="goalName" placeholder="Dream Car">
+
+      <div class="row">
+        <div>
+          <label>Target (€)</label>
+          <input type="number" id="targetAmount" placeholder="15000">
+        </div>
+        <div>
+          <label>Saved (€)</label>
+          <input type="number" id="savedAmount" placeholder="2500">
+        </div>
+        <div>
+          <label>Per Month (€)</label>
+          <input type="number" id="monthlySave" placeholder="700">
+        </div>
+      </div>
+
+      <button id="addBtn">+ Add Goal</button>
+    </div>
+
+    <!-- JavaScript renders your saved goal cards right here -->
+    <div id="goalsList" class="goals-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
